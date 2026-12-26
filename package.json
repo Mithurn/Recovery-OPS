@@ -32,7 +32,7 @@
     "@fontsource/press-start-2p": "^5.3.1",
     "@openrouter/ai-sdk-provider": "^3.1.0",
     "ai": "^7.1.18",
-    "bullmq": "^5.81.6",
+    "bullmq": "^6.9.2",
     "fastify": "^5.12.10",
     "geist": "^1.10.0",
     "ioredis": "^5.4.2",
